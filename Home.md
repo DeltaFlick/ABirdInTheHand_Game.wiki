@@ -16,6 +16,8 @@ Beautiful Birds:
 ![image](https://github.com/user-attachments/assets/1fba15f7-722b-4bc8-adc5-e93876b1bff6)
 ![image](https://github.com/user-attachments/assets/57fa6443-8e46-47f5-b073-ae4f3ea360d0)
 ![image](https://github.com/user-attachments/assets/b6bb6bb8-0c27-4896-9682-37f6b2fda94e)
+![image](https://github.com/user-attachments/assets/1037c87a-35ae-48d4-bf57-8a62b5f70c5e)
+
 
 ### Design Conventions
 
@@ -38,6 +40,9 @@ The Early idea for A Bird in the Hand follows the "high chaos" rule, wherein the
 First Layouts:
 
 ![image](https://github.com/user-attachments/assets/e555401f-c462-4990-a45d-0095786e6cff)
+
+![image](https://github.com/user-attachments/assets/f6f2c57b-2451-4898-b430-fce2338864aa)
+
 
 Edits:
 
