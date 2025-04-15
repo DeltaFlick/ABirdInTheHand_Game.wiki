@@ -10,6 +10,11 @@
 
 ![image](https://github.com/user-attachments/assets/e0b1d57d-8e62-42d4-9c3a-c6f6ab1298b5)
 
+![image](https://github.com/user-attachments/assets/24f7c88a-6628-4431-b0ca-55b789238e98)
+
+![image](https://github.com/user-attachments/assets/5bfb3cdd-cefb-47f9-84c0-3d096deff4f9)
+
+
 ### Core Mechanics
 
 The three pillars of our gameplay experience are as follows: 
