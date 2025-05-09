@@ -1,6 +1,6 @@
-# Coding
+# Coding Style
 
-## Coding Style
+## Input System
 
 ## Mechanics
 
