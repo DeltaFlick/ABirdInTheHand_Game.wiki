@@ -1,4 +1,4 @@
-### Core Mechanics
+## Core Mechanics
 
 The three pillars of our gameplay experience are as follows: 
 - Multiplayer Chaos
@@ -13,11 +13,11 @@ The layout will be split-screen, where the screen is divided into four, and the 
 The birds' "win condition" is to destroy a specific value amount of items and to escape from captivity.
 The human's "win condition" is to cage the birds and prevent the destruction. 
 
-### Game Scope
+## Game Scope
 
 For Jaz or Steph to fill out
 
-### Inspirations
+## Inspiration
 
 "A Bird in the Hand" takes inspiration from games such as:
 - Untitled Goose Game
@@ -48,9 +48,9 @@ Style inspiration is taken from existing low-poly birds, the bright colours of i
 
 
 
-### Design Conventions
+## Design Conventions
 
-##Poly Counts
+###Poly Counts
 
 ![image](https://github.com/user-attachments/assets/a9f21390-c857-44cd-b7ec-8156bb2b2f2c)
 
@@ -59,14 +59,14 @@ Style inspiration is taken from existing low-poly birds, the bright colours of i
 - Interactable environments:
 - Non-interactable Environment:
 
-## Style Guide
+### Style Guide
 
 
 ### Colour Palette
 
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
-## Early Concept
+### Early Concept
 The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein the bird players knock over and break items in the environment, whilst the opponent player, a human, has to catch and hinder the birds in their bid for destruction. 
 
 
