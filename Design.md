@@ -5,10 +5,13 @@ The three pillars of our gameplay experience are as follows:
 - Casual + Silly 
 - Low Poly, High Octane
 
+![Slide3](https://github.com/user-attachments/assets/e0be162d-2349-422e-b959-273b87d5b725)
 
-The key gameplay follows the player being one of four characters, either one of three birds or human, it will be split-screen where the screen is divided into four and the birds are third person whilst the human character is first person. 
-The birds "win condition" is be to destroy up to a specific value amount of items and escape.
-the Humans "win condition" is to cage the birds and prevent the destruction. 
+
+The key gameplay follows the player, choosing one of four characters; one of three birds or a human.
+The layout will be split-screen, where the screen is divided into four, and the birds are third person whilst the human character is first person. 
+The birds' "win condition" is to destroy a specific value amount of items and to escape from captivity.
+The human's "win condition" is to cage the birds and prevent the destruction. 
 
 ### Game Scope
 
@@ -16,12 +19,14 @@ For Jaz or Steph to fill out
 
 ### Inspirations
 
-A bird in the hand takes inspiration from the chaos of such games as:
+"A Bird in the Hand" takes inspiration from games such as:
 - Untitled Goose Game
 - Katamari Damacy
 - Evolve
 - Who's Your Daddy
 - Animal Crossing Sweet Days
+
+With an emphasis on asymmetrical gameplay, and capturing the silly mood of chasing, and being chased.
 
 ![image](https://github.com/user-attachments/assets/cf456a49-559f-44d6-b7d3-e49e6c01142c)
 
@@ -30,7 +35,9 @@ A bird in the hand takes inspiration from the chaos of such games as:
 
 ### Mood Board
 
-The general mood of a bird in the hand is silly, with a couch co-op style casual multiplayer, a good way to describe the game would be low poly, high octane with instances of player-driven tension.
+The general mood of "A Bird in the Hand" is silly, in a couch co-op style casual multiplayer style. A good way to describe the game would be low poly, high octane - with instances of player-driven tension.
+
+Style inspiration is taken from existing low-poly birds, the bright colours of irl birds, and their cheeky natures.
 
 ![image](https://github.com/user-attachments/assets/be6c9c1c-7c29-45ed-9827-ac412fd7aae4)
 
@@ -52,11 +59,27 @@ The general mood of a bird in the hand is silly, with a couch co-op style casual
 - Interactable environments:
 - Non-interactable Environment:
 
-## Colour Palette and Style Guide
+## Style Guide
+
+
+### Colour Palette
+
+![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
 ## Early Concept
-The Early idea for A Bird in the Hand follows the "high chaos" rule, wherein the player, a bird causes as much chaos as possible to win whilst the opponent player, a human, has to catch and hinder the birds in their bid for destruction. 
+The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein the bird players knock over and break items in the environment, whilst the opponent player, a human, has to catch and hinder the birds in their bid for destruction. 
 
 
+![Slide8](https://github.com/user-attachments/assets/735dc0d0-c2e8-4f61-a608-c5ef42ba5779)
+
+![Slide9](https://github.com/user-attachments/assets/037d3462-09b8-4787-a63f-9c85491d54df)
+
+![Slide10](https://github.com/user-attachments/assets/ed31a532-4b44-4779-bae9-27680c86f1cd)
+
+![Slide11](https://github.com/user-attachments/assets/ed4f23e4-1d0e-4d16-af21-7732ec58f35f)
+
+![Slide12](https://github.com/user-attachments/assets/a078f414-bd1e-496a-a2a8-84b3daba2911)
+
+![Slide13](https://github.com/user-attachments/assets/b2759e30-ca1f-4ea7-b794-b2f7a7c2ea6b)
 
 
