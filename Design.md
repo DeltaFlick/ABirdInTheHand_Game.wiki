@@ -27,7 +27,7 @@ A bird in the hand takes inspiration from the chaos of such games as:
 - Untitled Goose Game
 - Katamari Damacy
 - Evolve
-- Who's your daddy
+- Who's Your Daddy
 - Animal Crossing Sweet Days
 
 ![image](https://github.com/user-attachments/assets/cf456a49-559f-44d6-b7d3-e49e6c01142c)
