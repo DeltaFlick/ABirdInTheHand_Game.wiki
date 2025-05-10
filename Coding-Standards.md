@@ -1,4 +1,4 @@
-## Coding Standards
+### Coding Standards
 
 PascalCase will be used for functions, methods and classes
 
@@ -16,12 +16,12 @@ public float scoreAddAmount;
 public int totalPlayers;
 private bool gameEnded;
 
-## Commenting
+### Commenting
 
 Comments will always start below the corresponding line
 Proper use of spelling, grammar and punctuation throughout code
 
-## Naming Conventions 
+### Naming Conventions 
 
 Scripts, prefabs, materials, folders and scenes are in PascalCase
 No spaces between words
@@ -46,6 +46,6 @@ PlayerManager
 TimerText
 GameController
 
-## Exporting
+### Exporting
 
 All 3D game assets will be exported as .fbx files to be imported into unity
