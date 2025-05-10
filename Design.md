@@ -17,6 +17,10 @@ The key gameplay follows the player being one of four characters, either one of 
 The birds "win condition" is be to destroy up to a specific value amount of items and escape.
 the Humans "win condition" is to cage the birds and prevent the destruction. 
 
+### Game Scope
+
+For Jaz or Steph to fill out
+
 ### Inspirations
 
 A bird in the hand takes inspiration from the chaos of such games as:
