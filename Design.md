@@ -45,8 +45,21 @@ Style inspiration is taken from existing low-poly birds, the bright colours of i
 
 ![image](https://github.com/user-attachments/assets/c5db5c1f-c24b-4616-8458-6fecd9802c65)
 
+### Early Concept
+The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein the bird players knock over and break items in the environment, whilst the opponent player, a human, has to catch and hinder the birds in their bid for destruction. 
 
 
+![Slide8](https://github.com/user-attachments/assets/735dc0d0-c2e8-4f61-a608-c5ef42ba5779)
+
+![Slide9](https://github.com/user-attachments/assets/037d3462-09b8-4787-a63f-9c85491d54df)
+
+![Slide10](https://github.com/user-attachments/assets/ed31a532-4b44-4779-bae9-27680c86f1cd)
+
+![Slide11](https://github.com/user-attachments/assets/ed4f23e4-1d0e-4d16-af21-7732ec58f35f)
+
+![Slide12](https://github.com/user-attachments/assets/a078f414-bd1e-496a-a2a8-84b3daba2911)
+
+![Slide13](https://github.com/user-attachments/assets/b2759e30-ca1f-4ea7-b794-b2f7a7c2ea6b)
 
 ## Design Conventions
 
@@ -66,20 +79,5 @@ Style inspiration is taken from existing low-poly birds, the bright colours of i
 
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
-### Early Concept
-The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein the bird players knock over and break items in the environment, whilst the opponent player, a human, has to catch and hinder the birds in their bid for destruction. 
-
-
-![Slide8](https://github.com/user-attachments/assets/735dc0d0-c2e8-4f61-a608-c5ef42ba5779)
-
-![Slide9](https://github.com/user-attachments/assets/037d3462-09b8-4787-a63f-9c85491d54df)
-
-![Slide10](https://github.com/user-attachments/assets/ed31a532-4b44-4779-bae9-27680c86f1cd)
-
-![Slide11](https://github.com/user-attachments/assets/ed4f23e4-1d0e-4d16-af21-7732ec58f35f)
-
-![Slide12](https://github.com/user-attachments/assets/a078f414-bd1e-496a-a2a8-84b3daba2911)
-
-![Slide13](https://github.com/user-attachments/assets/b2759e30-ca1f-4ea7-b794-b2f7a7c2ea6b)
 
 
