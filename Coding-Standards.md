@@ -1,4 +1,4 @@
-### Coding Standards
+## Coding Standards
 
 PascalCase will be used for functions, methods and classes
 
