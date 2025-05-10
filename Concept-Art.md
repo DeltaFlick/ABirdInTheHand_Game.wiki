@@ -30,6 +30,14 @@ SL
 
 FC
 
+### Budgie Turnarounds
+
+![bird blue ref](https://github.com/user-attachments/assets/b6351861-2b0c-47b7-aeab-86b233aae4da)
+
+![budgie green](https://github.com/user-attachments/assets/5d3836b1-3c97-450b-bfaf-66dd6cac6bf5)
+
+SL
+
 ## Humans
 
 ![turnaroundx1](https://github.com/user-attachments/assets/cb390ff1-e82b-4908-ba97-3061752830d5)
