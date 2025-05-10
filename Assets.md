@@ -1,6 +1,6 @@
 ## Art
 
-# Character Models
+### Character Models
 
 ## Game Objects
 
