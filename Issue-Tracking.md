@@ -1,10 +1,10 @@
-#Submissions
+## Submissions
 
 1. Any issues found during playtesting can be submitted in the **Issues **tab on GitHub
 2. Use the **Bug Report** template and fill out information
 3. Apply either a Low, Medium or High impact label
 
-#Template
+## Template
 
 ```
 
