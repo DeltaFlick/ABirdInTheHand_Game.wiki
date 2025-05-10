@@ -12,8 +12,9 @@ camelCase will be used for variables, which are always listed at the top of the 
 
 For example:
 
-private float jumpForce;
-private float maxSpeed;
+public float scoreAddAmount;
+public int totalPlayers;
+private bool gameEnded;
 
 ## Commenting
 
@@ -32,16 +33,18 @@ StandardMaterial
 EnvironmentAssets
 MainMenu
 
-Certain game-objects such as animations do not follow these naming conventions, using ________
+Animations follow a different naming convention, using Name@Animation instead
 
-For Example:
+For example:
+BudgieV1B@Fly
+BudgieV1G@Walk
 
 Assets in the Unity hierarchy will follow naming conventions
 
 For Example:
 PlayerManager
 TimerText
-SceneManager
+GameController
 
 ## Exporting
 
