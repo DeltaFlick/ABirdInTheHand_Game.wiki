@@ -1,5 +1,7 @@
 ## Art
 
+# 
+
 ## Game Objects
 
 ## Input Settings
@@ -8,6 +10,6 @@
 
 ## Prefabs
 
-# Scenes
+## Scenes
 
-# Scripts
+## Scripts
