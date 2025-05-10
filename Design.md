@@ -1,5 +1,3 @@
-## Design
-
 ![image](https://github.com/user-attachments/assets/ba8c4da3-df75-4cbc-a91a-a91986d774e5)
 
 ![image](https://github.com/user-attachments/assets/e0b1d57d-8e62-42d4-9c3a-c6f6ab1298b5)
