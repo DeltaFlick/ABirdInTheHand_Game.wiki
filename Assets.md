@@ -14,6 +14,8 @@
 
 ## Input Settings
 
+* ThirdPersonActionsAsset (Input Action Asset & Script)
+
 ## Materials
 
 ## Prefabs
@@ -23,6 +25,10 @@
 ### Player Prefabs
 
 ## Scenes
+
+* MainMenu
+* MainLevel
+* BirdsWin
 
 ## Scripts
 
