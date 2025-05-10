@@ -1,5 +1,7 @@
 # Characters
 
+## Birds
+
 ![b1](https://github.com/user-attachments/assets/0159a4da-442a-4ace-829b-3bf3a673c9b7)
 
 ![b2](https://github.com/user-attachments/assets/d377a43d-efbe-4ff7-be23-e816e9762591)
@@ -14,7 +16,12 @@
 
 ![image 2](https://github.com/user-attachments/assets/7b9d1a76-c1ad-448f-9a49-9068e18e429e)
 
+![image](https://github.com/user-attachments/assets/f818482a-a362-4ed9-a694-6d394472ae2b)
+
+
 Steph
+
+## Humans
 
 # Environment
 
