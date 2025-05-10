@@ -1,17 +1,10 @@
-![image](https://github.com/user-attachments/assets/ba8c4da3-df75-4cbc-a91a-a91986d774e5)
-
-![image](https://github.com/user-attachments/assets/e0b1d57d-8e62-42d4-9c3a-c6f6ab1298b5)
-
-![image](https://github.com/user-attachments/assets/24f7c88a-6628-4431-b0ca-55b789238e98)
-
-![image](https://github.com/user-attachments/assets/5bfb3cdd-cefb-47f9-84c0-3d096deff4f9)
-
 ### Core Mechanics
 
 The three pillars of our gameplay experience are as follows: 
 - Multiplayer Chaos
 - Casual + Silly 
 - Low Poly, High Octane
+
 
 The key gameplay follows the player being one of four characters, either one of three birds or human, it will be split-screen where the screen is divided into four and the birds are third person whilst the human character is first person. 
 The birds "win condition" is be to destroy up to a specific value amount of items and escape.
