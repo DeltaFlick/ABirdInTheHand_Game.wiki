@@ -1,6 +1,6 @@
 ## Description
 
-A Bird In The Hand is a 
+A Bird In The Hand is a chaotic, silly little party game
 
 ## First 5 Minutes
 
