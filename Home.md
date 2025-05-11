@@ -6,14 +6,14 @@
 
 [Assets](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Assets)
 
-[Coding Standards](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/CodingStandards)
+[Coding Standards](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Coding-Standards)
 
-[Concept Art](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/ConceptArt)
+[Concept Art](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Concept-Art)
 
 [Design](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Design)
 
-[Gameplay Mechanics](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/GameplayMechanics)
+[Gameplay Mechanics](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Gameplay-Mechanics)
 
-[Issue Tracking](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/IssueTracking)
+[Issue Tracking](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Issue-Tracking)
 
 [Story](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Story)
