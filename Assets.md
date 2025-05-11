@@ -2,6 +2,9 @@
 
 ### Character Models
 
+* BudgieV1B
+* BudgieV1G
+
 ### Environment Models
 
 * Arm Chair
@@ -34,7 +37,7 @@
 * Tyre
 * Tyre Shelf
 
-### Animations
+### Animations (Not implemented yet)
 
 ### Fonts
 
