@@ -10,7 +10,7 @@ For example:
 
 * private Vector3 GetCameraForward();
 
-[lowerCamelCase] (https://www.techtarget.com/whatis/definition/lowerCamelCase) will be used for variables, which are always listed at the top of the script
+[lowerCamelCase](https://www.techtarget.com/whatis/definition/lowerCamelCase) will be used for variables, which are always listed at the top of the script
 
 For example:
 
