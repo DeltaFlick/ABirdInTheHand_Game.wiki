@@ -30,6 +30,10 @@ Coding standards for A Bird In The Hand
 Comments will always start below the corresponding line
 Proper use of spelling, grammar and punctuation throughout code
 
+
+***
+
+
 ### Naming Conventions 
 
 Scripts, prefabs, materials, folders and scenes are in PascalCase
@@ -66,6 +70,9 @@ Assets in the Unity hierarchy will follow naming conventions
 * TimerText
 
 * GameController
+
+
+***
 
 
 ### Exporting
