@@ -5,3 +5,15 @@
 ![image](https://github.com/user-attachments/assets/7f23c8c4-0df3-427f-87fc-65a7bd3b3a8d)
 
 Assets
+
+Coding Standards
+
+Concept Art
+
+Design
+
+Gameplay Mechanics
+
+Issue Tracking
+
+Story
