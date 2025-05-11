@@ -1,4 +1,8 @@
-## Coding Standards
+Coding standards for A Bird In The Hand
+
+
+***
+
 
 [PascalCase](https://www.theserverside.com/definition/Pascal-case) will be used for functions, methods and classes
 
