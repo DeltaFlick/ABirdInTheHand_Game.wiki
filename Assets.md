@@ -4,38 +4,106 @@
 
 ### Environment Models
 
-### Animations
+* Arm Chair
+* Bin
+* Bird Cage
+* Book Shelf
+* Box
+* Box_Broken
+* Building
+* Coffee Table
+* Console Table
+* Couch
+* Desk
+* Desk Chair
+* Double Bed
+* Flat Screen
+* Floor Lamp
+* Fridge
+* Garage Short Drawers
+* Garage Tall Drawers
+* Gas Can
+* Gas Can Shelf
+* Kitchen Cabinet
+* Pantry Shelf
+* Potted Tree
+* Side Table 
+* Stool
+* Storage Cubes
+* Stove
+* Tyre
+* Tyre Shelf
 
-### Sprites
+### Animations
 
 ### Fonts
 
-## Game Objects
+* Amoriate Font
+* Amoriate SDF
 
 ## Input Settings
 
-* ThirdPersonActionsAsset (Input Action Asset & Script)
+* ThirdPersonActionsAsset (Input Action Asset)
+* ThirdPersonActionsAsset (Script)
 
 ## Materials
+
+* Birb
 
 ## Prefabs
 
 ### Environment Prefabs
 
+* Box_Broken
+
 ### Player Prefabs
+
+* BirdPrefab
+* HumanPrefab
 
 ## Scenes
 
 * MainMenu
 * MainLevel
+* Draw
 * BirdsWin
+* HumansWin
 
 ## Scripts
 
 ### Title Screen
 
+* ExitGame
+* StartGame
+* TextSlider
+
 ### Lobby
 
-### Main Game
+* PlayerSwapCoordinator
+* PlayerSwapHandler
+* RoundStart
+* SwapZone
+
+### Main Gameplay
+
+* BirdLose
+* BirdWin
+* CameraHolder
+* CinemachineInputHandler
+* Destructible
+* HumanCamera
+* HumanLose
+* HumanWIn
+* InputHandler
+* PickupController
+* PlayerControls
+* PlayerManager
+* ScoreSystem
+* Timer
+* ToggleOnPLayerJoin
+* WinLose
 
 ### Game Over
+
+* FadeOverlay
+* GameOverUI
