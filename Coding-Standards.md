@@ -1,6 +1,6 @@
 ## Coding Standards
 
-#### PascalCase will be used for functions, methods and classes
+### PascalCase will be used for functions, methods and classes
 
 For example:
 
@@ -10,7 +10,7 @@ private void OnEnable();
 
 private Vector3 GetCameraForward();
 
-#### camelCase will be used for variables, which are always listed at the top of the script
+### camelCase will be used for variables, which are always listed at the top of the script
 
 For example:
 
@@ -44,7 +44,7 @@ EnvironmentAssets
 MainMenu
 
 
-#### Animations follow a different naming convention, using Name@Animation instead
+### Animations follow a different naming convention, using Name@Animation instead
 
 For example:
 
@@ -53,7 +53,7 @@ BudgieV1B@Fly
 BudgieV1G@Walk
 
 
-#### Assets in the Unity hierarchy will follow naming conventions
+### Assets in the Unity hierarchy will follow naming conventions
 
 For Example:
 
