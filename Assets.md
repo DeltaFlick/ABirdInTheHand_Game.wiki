@@ -96,8 +96,12 @@
 
 ### Main Gameplay
 
+* BirdCageTrigger
+* BirdIdentifier
 * BirdLose
+* BirdManager
 * BirdWin
+* CageTeleportTrigger
 * CameraHolder
 * CinemachineInputHandler
 * Destructible
