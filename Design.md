@@ -1,4 +1,6 @@
-## Core Mechanics
+# Design Guide
+
+## Design Pillars
 
 The three pillars of our gameplay experience are as follows: 
 - Multiplayer Chaos
@@ -13,9 +15,13 @@ The layout will be split-screen, where the screen is divided into four, and the 
 The birds' "win condition" is to destroy a specific value amount of items and to escape from captivity.
 The human's "win condition" is to cage the birds and prevent the destruction. 
 
-## Game Scope
+## Gamefeel
+
+## Scope
 
 For Jaz or Steph to fill out
+
+## Target Audience
 
 ## Inspiration
 
@@ -61,23 +67,25 @@ The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein th
 
 ![Slide13](https://github.com/user-attachments/assets/b2759e30-ca1f-4ea7-b794-b2f7a7c2ea6b)
 
-## Design Conventions
+# Style Guide
 
-###Poly Counts
-
-![image](https://github.com/user-attachments/assets/a9f21390-c857-44cd-b7ec-8156bb2b2f2c)
-
-- Birds:
-- Human:
-- Interactable environments:
-- Non-interactable Environment:
-
-### Style Guide
-
+## Aesthetics
 
 ### Colour Palette
 
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
+
+### Poly Count
+- Birds: >600
+- Human: >1600
+- Furniture and items: 600-1500 
+- House: >3600
+
+![image](https://github.com/user-attachments/assets/a9f21390-c857-44cd-b7ec-8156bb2b2f2c)
+
+### Font
+
+
 
 
 
