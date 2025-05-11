@@ -1,8 +1,15 @@
 ## Description
 
-A Bird In The Hand is a chaotic, silly little party game
+A Bird In The Hand is a chaotic, silly little party game focused around winning round based matches, messing with your friends and embracing the chaos. It features a first person Human character that tries to trap all the Birds in his bird cage to save his precious valuables, and a Bird character that tries to destroy all the valuable items in the house.
+
 
 ## First 5 Minutes
+
+When they first boot up the game, the players are taken to the main menu, where they can exit the game, mess with the options or start the game. After pressing "Start Game", the players are shown the overview screen, a simple camera that shows the insides of the house. When they press any key on the keyboard, or the "Start" button on controller, they will join the Lobby.
+
+In the lobby, players can swap characters if they're in the cube area and press Interact (E or Right button), and if all players enter the cylinder area, they will be teleported to the house and the round will start. 
+
+During the round, a timer will count down from 5 minutes at the top of the screen and the players will now face each-other to complete their goals. The Humans must grab all the Birds and place them in the bird cage to win, and the birds must destroy all the valuables to win. 
 
 ## Character Mechanics
 
@@ -18,7 +25,7 @@ Destroying: If specific objects are dropped from certain heights, they will brea
 
 ## Environment Mechanics
 
-Timer: At the beginning op each round, a 5 minute timer appears, if the Human doesn't capture all the Birds by the end of the timer, the Human loses.
+Timer: At the beginning op each round, a 5 minute timer appears, if the Human doesn't capture all the Birds by the end of the timer, the round ends on a Draw.
 
 Score: Each destroyed object adds score values depending on how difficult it is to destroy that object, if the score reaches 100, the Birds win.
 
