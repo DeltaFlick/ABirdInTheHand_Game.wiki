@@ -25,7 +25,7 @@ The human player should feel exasperated with the bird players' antics, tempered
 
 ## Scope
 
-The scope for Semester 1 is to have a playable "house" level in which up to bird players and a human player can take part in timed gameplay. 
+The scope for Semester 1 is to have a playable "house" level in which up to bird players and a human player can take part in timed gameplay. We want both the Human and Bird players to be playable in a 4 player split screen setup and for the general layout and most of the furniture of the house to be finished. We want the Human player to be able to pick up objects (including the Bird player) and if certain objects are dropped from a height, they will be destroyed, adding destruction points based on how difficult they are to destroy. There will be 3 different game end conditions, the Humans win if all the Birds are trapped in the cage, the Birds win if they get 100 destruction points and the game draws if the timer runs out before either wins.
 
 ## Target Audience
 The target audience for "A Bird in the Hand" is anyone who likes silly casual multiplayer games. The game is designed to be simple and accessible.
