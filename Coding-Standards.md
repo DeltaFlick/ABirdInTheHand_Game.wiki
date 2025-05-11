@@ -1,24 +1,24 @@
 ## Coding Standards
 
-### PascalCase will be used for functions, methods and classes
+PascalCase will be used for functions, methods and classes
 
 For example:
 
-void CheckWinCondition();
+* void CheckWinCondition();
 
-private void OnEnable();
+* private void OnEnable();
 
-private Vector3 GetCameraForward();
+* private Vector3 GetCameraForward();
 
-### camelCase will be used for variables, which are always listed at the top of the script
+camelCase will be used for variables, which are always listed at the top of the script
 
 For example:
 
-public float scoreAddAmount;
+* public float scoreAddAmount;
 
-public int totalPlayers;
+* public int totalPlayers;
 
-private bool gameEnded;
+* private bool gameEnded;
 
 
 ### Commenting
@@ -33,35 +33,35 @@ No spaces between words
 
 For Example:
 
-PlayerControls
+* PlayerControls
 
-BirdPrefab
+* BirdPrefab
 
-StandardMaterial
+* StandardMaterial
 
-EnvironmentAssets
+* EnvironmentAssets
 
-MainMenu
+* MainMenu
 
 
-### Animations follow a different naming convention, using Name@Animation instead
+Animations follow a different naming convention, using Name@Animation instead
 
 For example:
 
-BudgieV1B@Fly
+* BudgieV1B@Fly
 
-BudgieV1G@Walk
+* BudgieV1G@Walk
 
 
-### Assets in the Unity hierarchy will follow naming conventions
+Assets in the Unity hierarchy will follow naming conventions
 
 For Example:
 
-PlayerManager
+* PlayerManager
 
-TimerText
+* TimerText
 
-GameController
+* GameController
 
 
 ### Exporting
