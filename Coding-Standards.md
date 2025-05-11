@@ -10,6 +10,7 @@ private void OnEnable();
 
 private Vector3 GetCameraForward();
 
+
 camelCase will be used for variables, which are always listed at the top of the script
 
 For example:
