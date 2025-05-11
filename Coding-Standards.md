@@ -1,6 +1,6 @@
 ## Coding Standards
 
-PascalCase will be used for functions, methods and classes
+[PascalCase](https://www.theserverside.com/definition/Pascal-case) will be used for functions, methods and classes
 
 For example:
 
