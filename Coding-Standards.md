@@ -2,7 +2,7 @@
 
 [PascalCase](https://www.theserverside.com/definition/Pascal-case) will be used for functions, methods and classes
 
-For example:
+**For example:**
 
 * void CheckWinCondition();
 
@@ -12,7 +12,7 @@ For example:
 
 [lowerCamelCase](https://www.techtarget.com/whatis/definition/lowerCamelCase) will be used for variables, which are always listed at the top of the script
 
-For example:
+**For example:**
 
 * public float scoreAddAmount;
 
@@ -31,7 +31,7 @@ Proper use of spelling, grammar and punctuation throughout code
 Scripts, prefabs, materials, folders and scenes are in PascalCase
 No spaces between words
 
-For Example:
+**For Example:**
 
 * PlayerControls
 
@@ -46,7 +46,7 @@ For Example:
 
 Animations follow a different naming convention, using Name@Animation instead
 
-For example:
+**For example:**
 
 * BudgieV1B@Fly
 
@@ -55,7 +55,7 @@ For example:
 
 Assets in the Unity hierarchy will follow naming conventions
 
-For Example:
+**For Example:**
 
 * PlayerManager
 
