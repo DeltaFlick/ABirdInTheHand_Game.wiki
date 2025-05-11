@@ -1,6 +1,6 @@
 ## Description
 
-A Bird In The Hand is a chaotic, silly little party game focused around winning round based matches, messing with your friends and embracing the chaos. It features a first person Human character that tries to trap all the Birds in his bird cage to save his precious valuables, and a Bird character that tries to destroy all the valuable items in the house.
+A Bird In The Hand is a chaotic, silly little party game focused around winning round based matches, messing with your friends and embracing the chaos. It features a first person Human character that tries to trap all the Birds in their bird cage, to save their precious valuables - and a Bird character that tries to destroy all the valuable items in the house.
 
 
 ## First 5 Minutes
