@@ -39,6 +39,12 @@
 
 ### Animations (Not implemented yet)
 
+BudgieV1B@Fly
+BudgieV1B@Walk
+BudgieV1B@Wiggle
+BudgieV1G@Fly
+BudgieV1G@Fly
+
 ### Fonts
 
 * Amoriate Font
