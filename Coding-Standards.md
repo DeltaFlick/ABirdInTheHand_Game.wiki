@@ -2,6 +2,7 @@
 
 PascalCase will be used for functions, methods and classes
 
+
 For example:
 
 void CheckWinCondition();
@@ -9,6 +10,7 @@ void CheckWinCondition();
 private void OnEnable();
 
 private Vector3 GetCameraForward();
+
 
 
 camelCase will be used for variables, which are always listed at the top of the script
