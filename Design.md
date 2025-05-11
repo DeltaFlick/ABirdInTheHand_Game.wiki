@@ -16,12 +16,48 @@ The birds' "win condition" is to destroy a specific value amount of items and to
 The human's "win condition" is to cage the birds and prevent the destruction. 
 
 ## Gamefeel
+The main vibe of the game is silly, with a little bit of panic and a whole lot of mischief mixed in. This casual couch co-op has low poly, high octane multiplayer gameplay- with instances of player-driven tension.
+
+The bird players should feel like they're doing something that they _know_ isn't allowed, and take delight in doing so.
+ 
+The human player should feel exasperated with the bird players' antics, tempered with amusement, and the satisfaction of halting their destruction.
+
 
 ## Scope
 
-For Jaz or Steph to fill out
+The scope for Semester 1 is to have a playable "house" level in which up to bird players and a human player can take part in timed gameplay. 
 
 ## Target Audience
+The target audience for "A Bird in the Hand" is anyone who likes silly casual multiplayer games. The game is designed to be simple and accessible.
+
+### Audience Personas
+
+1. Brian
+<br />Age: 10
+<br />Occupation: Schoolkid
+<br />Likes: Games/Playing outside/Anything his siblings are interested in
+<br />Dislikes: Being left out/Being bored
+<br />Favourite games: Roblox/MarioKart/Lego Star Wars
+<br />Quote: "Can I have a turn?"
+
+***
+
+2. Brennan
+<br />Age: 17
+<br />Occupation: Streamer
+<br />Likes: Streaming/Playing games online with friends
+<br />Dislikes: Being interrupted while streaming
+<br />Favourite games: Fortnite/LoL/Cod
+<br />Quote: 'Get out of my room!"
+
+***
+3. Catherine
+<br />Age: 45
+<br />Occupation: Teacher
+<br />Likes: A day without marking/Spending time with her family
+<br />Dislikes: Violent games/Arguments
+<br />Favourite Games: Overcooked/Animal Crossing/Stardew Valley
+<br />Quote: "Is there something that we can all play?"
 
 ## Inspiration
 
@@ -38,10 +74,7 @@ With an emphasis on asymmetrical gameplay, and capturing the silly mood of chasi
 
 
 
-
 ### Mood Board
-
-The general mood of "A Bird in the Hand" is silly, in a couch co-op style casual multiplayer style. A good way to describe the game would be low poly, high octane - with instances of player-driven tension.
 
 Style inspiration is taken from existing low-poly birds, the bright colours of irl birds, and their cheeky natures.
 
@@ -70,7 +103,7 @@ The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein th
 # Style Guide
 
 ## Colour Palette
-
+The colour palette is bright and simple, in line with the gameplay and general vibe.
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
 ## Poly Count Limits
