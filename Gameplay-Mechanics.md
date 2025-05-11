@@ -2,7 +2,7 @@
 
 ## Character Mechanics
 
-### Camera Movement: ### Use the mouse or right stick to move the camera. The Bird players use a 3rd person camera while the Human players use a 1st person camera.
+Camera Movement: Use the mouse or right stick to move the camera. The Bird players use a 3rd person camera while the Human players use a 1st person camera.
 
 Movement: Use WASD or the left stick to move the player in any 4 directions.
 
