@@ -69,21 +69,22 @@ The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein th
 
 # Style Guide
 
-## Aesthetics
-
-### Colour Palette
+## Colour Palette
 
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
-### Poly Count
-- Birds: >600
-- Human: >1600
+## Poly Count Limits
+- Birds: 600
+- Human: 1600
 - Furniture and items: 600-1500 
-- House: >3600
+- House Level: 3600
 
 ![image](https://github.com/user-attachments/assets/a9f21390-c857-44cd-b7ec-8156bb2b2f2c)
 
-### Font
+## Font
+![image](https://github.com/user-attachments/assets/e2e039b0-3744-47e1-b65b-09257c3210eb)
+
+Designed by Haley Fiege - https://www.haleyfiege.fun/fonts
 
 
 
