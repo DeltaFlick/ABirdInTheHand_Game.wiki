@@ -1,6 +1,6 @@
 ## Coding Standards
 
-will be used for functions, methods and classes
+PascalCase will be used for functions, methods and classes
 
 For example:
 
