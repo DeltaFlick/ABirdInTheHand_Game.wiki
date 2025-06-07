@@ -16,5 +16,5 @@
 
 * Put more emphasis on art direction, lighting and colour coding
 * Make a mood board for colouring and lighting
-* More often team meetings
+* More frequent team meetings
 * Put more time into planning the entire project at the beginning
