@@ -8,5 +8,5 @@ This project uses FMOD for all audio in the game
 
 ## Music ##
 
-- Happy Days (Bingus)
+- Happy Days (Mitch)
 
