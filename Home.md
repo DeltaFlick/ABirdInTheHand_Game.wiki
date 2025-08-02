@@ -6,6 +6,8 @@
 
 [Assets](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Assets)
 
+[Audio](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Audio)
+
 [Coding Standards](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Coding-Standards)
 
 [Concept Art](https://github.com/DeltaFlick/ABirdInTheHand_Game/wiki/Concept-Art)
