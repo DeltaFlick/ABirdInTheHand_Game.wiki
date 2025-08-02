@@ -4,7 +4,7 @@ This project uses FMOD for all audio in the game
 
 ## Sound Effects ##
 
-- GrassyFootsteps
+- Grassy Footsteps
 
 ## Music ##
 
