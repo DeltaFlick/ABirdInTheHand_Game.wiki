@@ -106,6 +106,12 @@ The first idea for "A Bird in the Hand" follows the "high chaos" rule wherein th
 The colour palette is bright and simple, in line with the gameplay and general vibe.
 ![PAlette](https://github.com/user-attachments/assets/7f083835-ea88-4b2f-bd95-284c8a3b4a50)
 
+## Bird Style Guide
+<img width="1000" height="1000" alt="birdvibes" src="https://github.com/user-attachments/assets/379e4da7-1005-4115-9580-d3a1ec94cb59" />
+
+## Human Style Guide
+<img width="1000" height="1000" alt="humanvibes" src="https://github.com/user-attachments/assets/01260173-b412-42e7-8316-599aa9e2abb3" />
+
 ## Poly Count Limits
 - Birds: 600
 - Human: 1600
