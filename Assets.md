@@ -200,6 +200,16 @@
 * BudgieV1G@Fly
 * BudgieV1G@Walk
 * BudgieV1G@Wiggle
+* Cockatiel@Fly
+* Cockatiel@Walk
+* Lovebird@Fly
+* Loverbird@Walk
+* Minnie@Walk
+* Mitch@Walk
+* Mitch@Jump
+* Pigeon@Fly
+* Pigeon@Walk
+
 
 ## 2D Art
 
