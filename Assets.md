@@ -291,62 +291,106 @@
 
 ## Materials
 
-* Birb
+* BirdUV
+* FenceMat
+* GlassMat
+* RopeWallBlueMat
+* RopeWallGreenMat
+* SlipperyMat
+* StartMat
+* SwapMat
+* UVMapEnviro
+
+## Music
+
+* AGoofyLittleGame
+* HappyDays
 
 ## Prefabs
 
-### Player Prefabs
+### Custom Pass
 
-* BirdPrefab
-* HumanPrefab
+* CustomPassOutline
+
+### Overlord Prefabs
+
+* BudgieBluePrefab
+* BudgieOrangePrefab
+* CockatielPrefab
+* LovebirdPrefab
+* MinniePrefab
+* MitchPrefab
+* PigeonPrefab
 
 ## Scenes
 
-* MainMenu
-* MainLevel
-* Draw
 * BirdsWin
+* Draw
 * HumansWin
+* MainLevel
+* MainMenu
 
 ## Scripts
 
-### Title Screen
+### AnimationControllers
 
-* ExitGame
-* StartGame
-* TextSlider
+* BirdAnimationController
+
+### Audio
+
+* OverlordAudioManager
+* RadioInteraction
+* Speaker
+* SpeakerController
 
 ### Lobby
 
-* PlayerSwapCoordinator
-* PlayerSwapHandler
 * RoundStart
-* SwapZone
+* SwapStation
+* ZeroGravityZone
 
 ### Main Gameplay
 
-* BirdCageTrigger
-* BirdIdentifier
-* BirdLose
-* BirdManager
-* BirdWin
-* CageTeleportTrigger
-* CameraHolder
-* CinemachineInputHandler
-* Destructible
-* HumanCamera
-* HumanLose
-* HumanWIn
-* InputHandler
+* BirdCageController
+* BreakableFalling
+* BreakableInteraction
+* CameraController
+* FollowParentRoot
+* InteractionController
+* OverlordColliderAdjuster
+* OverlordSwapHandler
 * PickupController
 * PlayerControls
+
+### Shader
+
+* PlayerCustomPass
+* PlayerShaderManager
+* ShaderSwapper
+
+### Tools
+
+* BirdIdentifier
+* BirdManager
+* CameraHolder
+* CinemachineInputHandler
+* ForceDrop
+* HumanIdentifier
+* IInteractable
+* InputHandler
+* OverlordRigidbodySetup
+* PlayerControlSchemeDetector
 * PlayerManager
-* ScoreSystem
-* Timer
-* ToggleOnPLayerJoin
-* WinLose
+* RescueEvents
+* StartCameraController
 
-### Game Over
+### UI
 
+* DynamicControlPrompt
 * FadeOverlay
-* GameOverUI
+* PlayerMenuController
+* PLayerUIManager
+* SceneMenuManager
+* ScoreSystem
+* TextSlider
+* Timer
