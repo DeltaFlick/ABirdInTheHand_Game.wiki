@@ -4,8 +4,87 @@
 
 * BudgieV1B
 * BudgieV1G
+* Cockatiel
+* Lovebird
+* Pigeon
+* Mitch
+* Minnie
 
 ### Environment Models
+
+## Lobby
+
+* ArcadeAirHockey
+* ArcadeAirHockeyPuck
+* ArcadeAirHockeyStriker
+* ArcadeBasketball
+* ArcadeBasketballMachine
+* ArcadeBird
+* ArcadeCashRegister
+* ArcadeClawMachine
+* ArcadeDanceMachine
+* ArcadeFan
+* ArcadeLights
+* ArcadeMachine
+* ArcadePillar
+* ArcadePinballMachine
+* ArcadePlanet
+* ArcadePrizeShelf
+* ArcadePrizeWheel
+* ArcadeRafters
+* ArcadeTicketPrinter
+* ArcadeVenshingMachine
+* ArcadeWalls
+* CafeteriaChairs
+* CafeteriaTables
+* CastleTowers
+* CastleWalls
+* EntranceBigTower
+* EntranceBridge
+* EntranceSmallTower
+* EntranceTerrain
+* EntranceTrees
+* EntranceWater
+* EntranceWizardTower
+* FenceEast
+* FenceNorth
+* FenceSouth
+* Floor
+* JungleGymBallPit
+* JungleGymBottomFloor
+* JungleGymBottomFloorRoof
+* JungleGymBottomFloorRopeWall
+* JungleGymClimbingPole
+* JungleGymLadder
+* JungleGymTopFloor
+* JungleGymTopFloorRoof
+* JungleGymTopFloorRopeWall
+* JungleGymTower1
+* JungleGymTower1RopeWall
+* JungleGymTower2
+* JungleGymTower2RopeWall
+* LobbyCage
+* SpaceBarrel
+* SpaceBarrelPallet
+* SpaceCorridors
+* SpaceCrater
+* SpaceGravityWalls
+* SpaceHangarLarge
+* SpaceHill
+* SpaceMeteorite
+* SpaceMiningBarrel
+* SpaceMiningRockLarge
+* SpaceMiningRockMedium
+* SpaceMiningRockSmall
+* SpaceMonorail
+* SpacePipe
+* SpaceRockClusterCircle
+* SpaceRockClusterSquare
+* SpaceRoundBuilding
+* SpaceSatelliteDish
+
+## Main House
+
 
 * Arm Chair
 * Bin
@@ -46,7 +125,7 @@
 * BudgieV1G@Walk
 * BudgieV1G@Wiggle
 
-### Fonts
+### 2D Art
 
 * Amoriate Font
 * Amoriate SDF
