@@ -121,3 +121,29 @@ SL/FC
 ![doors_windows_floor](https://github.com/user-attachments/assets/14a2707a-16ff-436d-8fc0-baf70a4c0602)
 
 SL
+
+# Marketing
+
+## Printed items
+
+### Poster Ideas
+
+![poster ideas](https://github.com/user-attachments/assets/6194d9e0-c4b3-40fe-b3cf-87fa320673f7)
+
+<img width="1200" height="1697" alt="2Posterbefore combine" src="https://github.com/user-attachments/assets/fdf53387-0cad-4f73-8e4d-41f528b6d5b4" />
+
+### Poster
+
+<img width="1200" height="1696" alt="2ABirdInTheHandPosterA4" src="https://github.com/user-attachments/assets/b55eea75-23ce-4600-9891-f33ec8507ed7" />
+
+
+### Business Cards
+
+<img width="791" height="514" alt="frontcard" src="https://github.com/user-attachments/assets/2bc05821-8e92-464c-b1c9-6b87f3834fd8" />
+
+<img width="789" height="515" alt="frbackcard" src="https://github.com/user-attachments/assets/138f2aea-a5d7-4d3b-9f04-ce64036f0d84" />
+
+
+### Stickers
+
+<img width="1200" height="1697" alt="2stickersheet" src="https://github.com/user-attachments/assets/4f89a374-451d-408c-a8e2-03cb61f2a625" />
