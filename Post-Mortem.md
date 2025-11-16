@@ -23,7 +23,7 @@
 # Semester 2
 ### What went well: ###
 
-Frequency and quality of team meetings
+*Frequency and quality of team meetings
 * Quality of work created
 * We finished all of our major sprint stories
 * The majority of team communication was effective
