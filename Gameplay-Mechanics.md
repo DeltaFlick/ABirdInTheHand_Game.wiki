@@ -5,41 +5,43 @@ A Bird In The Hand is a chaotic, silly little party game focused around winning 
 
 ## First 5 Minutes
 
-When they first boot up the game, the players are taken to the main menu, where they can exit the game, mess with the options or start the game. After pressing "Start Game", the players are shown the overview screen, a simple camera that shows the insides of the house. When they press any key on the keyboard, or the "Start" button on controller, they will join the Lobby.
+When they first boot up the game, the players are taken to the main menu, where they can exit the game or start the game. After pressing "Start Game", the players are shown the overview screen, a simple camera that shows the insides of the house. When they press any key on the keyboard, or the "Select" button on controller, they will join the Lobby.
 
-In the lobby, players can swap characters if they're in the cube area and press Interact (E or Right button), and if all players enter the cylinder area, they will be teleported to the house and the round will start. 
+In the lobby, players can swap characters by pressing Esc or Select, and if all players enter the large bird cage in the middle of the lobby, they will be teleported to the house and the round will start. 
 
 During the round, a timer will count down from 5 minutes at the top of the screen and the players will now face each-other to complete their goals. The Humans must grab all the Birds and place them in the bird cage to win, and the birds must destroy all the valuables to win.
 
-Lets say the birds win the game before the first 5 minutes are up. A bird victory screen will appear, where the players can choose whether to exit the game or return to the lobby.
+If all the birds are trapped, the humans win, if the birds destroy all the valuables, they win, and if the timer runs out before either happens, the game ends with a draw.
 
 ## Character Mechanics
 
-Camera Movement: Use the mouse or right stick to move the camera. The Bird players use a 3rd person camera while the Human players use a 1st person camera.
+Camera Movement: Use the Mouse or Right Stick to move the camera.
 
-Movement: Use WASD or the left stick to move the player in any 4 directions.
+Movement: Use WASD or the Left Stick to move the player in any 4 directions.
 
-Jumping: Press space or the south button to jump, characters have different jump heights and gravity values.
+Jumping: Press Space or Button South to jump, characters have different jump heights and gravity values.
 
-Grabbing: The human can press left click or right trigger to pick up and drop certain objects.
+Grabbing: The human can press Left Click or Right Trigger to pick up and drop certain objects.
 
-Destroying: If specific objects are dropped from certain heights, they will break apart.
+Interaction: Press E or Button East to interact with certain objects
+
+Destroying: If specific objects are dropped from certain heights or interacted with, they will break apart.
 
 ## Environment Mechanics
 
 Timer: At the beginning op each round, a 5 minute timer appears, if the Human doesn't capture all the Birds by the end of the timer, the round ends on a Draw.
 
-Score: Each destroyed object adds score values depending on how difficult it is to destroy that object, if the score reaches 100, the Birds win.
+Score: Each destroyed object adds score values depending on how difficult it is to destroy that object, if the score reaches 50, the Birds win.
 
-Cage: If the birds get too close to the cage, they will be teleported inside the cage and trapped, if all birds are inside the cage, the Human wins.
+Cage: If a Human picks up a Bird and drags them to the bird cage, the bird will be trapped, and can only be released if another bird stays near the bird cage for 5 seconds straight
 
-Game Start: In the Lobby, if all players are in the cylinder collider, players will be teleported to the house and the game will start.
+Game Start: In the Lobby, if all players are in the large bird cage, players will be teleported to the house and the game will start.
 
-Changing Characters: In the lobby, if players press E or the right button, they will swap characters.
+Changing Characters: In the lobby, if players press Esc or the Select, they will open a character swap menu. Use the WASD keys or the Left Joystick to choose your character, and press Enter or Button South to confirm.
 
 ## Screens & Menus
 
-Title Screen: Plays at the beginning of the game, includes options, start and exit buttons.
+Title Screen: Plays at the beginning of the game, includes start and exit buttons.
 
 Options Menu: Allows the players to change certain options (not fully implemented yet)
 
