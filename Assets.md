@@ -210,11 +210,79 @@
 * Pigeon@Fly
 * Pigeon@Walk
 
-
 ## 2D Art
 
-* Amoriate Font
-* Amoriate SDF
+### Textures
+
+* BirdUV
+* BudgieDrama
+* UVMapEnviro
+
+### PNG
+
+* BGBirds1
+* BGBirds2
+* BGBirdsFaded1
+* BGBirdsFaded2
+* BGBlue
+* BGBlueConfetti
+* BGOrange
+* BGYellowConfetti
+* PCRC
+* PCSpace
+* PSCircle
+* PSSelect
+* PSSquare
+* PSTriangle
+* PSX
+* TextBoxLM
+* TextBoxLMHL
+* TextBoxLT
+* TextBoxLTHL
+* TextBoxLW
+* TextBoxLWHL
+* TextBoxSM
+* TextBoxSMHL
+* TextBoxST
+* TextBoxSTHL
+* TextBoxSW
+* TextBoxSWHL
+* XboxA
+* XboxB
+* XboxRT
+* XboxSelect
+* XboxX
+* XboxY_a2
+
+### SVG
+
+* GameLogo
+* StudioLogoBlack
+* StudioLogoBlue
+* StudioLogoWhite
+* TextBoxLM
+* TextBoxLMHL
+* TextBoxLT
+* TextBoxLTHL
+* TextBoxLW
+* TextBoxLWHL
+* TextBoxSM
+* TextBoxSMHL
+* TextBoxST
+* TextBoxSTHL
+* TextBoxSW
+* TextBoxSWHL
+
+### Fonts
+
+* Quicksand-Bold
+* Quicksand-Light
+* Quicksand-Medium
+* Quicksand-Regular
+* Quicksand-SemiBold
+* Sniglet-ExtraBold
+* Sniglet-Regular
+* SnigletFont
 
 ## Input Settings
 
