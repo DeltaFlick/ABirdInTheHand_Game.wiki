@@ -126,5 +126,17 @@ The colour palette is bright and simple, in line with the gameplay and general v
 
 Designed by Haley Fiege - https://www.haleyfiege.fun/fonts
 
+## Logos
 
+### Studio Logo
+
+<img width="500" height="610" alt="StudioLogoBlack" src="https://github.com/user-attachments/assets/b1d578e8-6320-4fec-8e11-20adb1c9b8bb" />
+
+<img width="500" height="610" alt="StudioLogoBlue" src="https://github.com/user-attachments/assets/afc30498-e1d1-4d48-ab36-8bee3d3047f9" />
+
+### Game Logo
+
+<img width="500" height="486" alt="GameLogoBlack" src="https://github.com/user-attachments/assets/2773b07b-fbc3-4a5c-a248-d14c7d16e05b" />
+
+<img width="500" height="500" alt="GameLogoBlue" src="https://github.com/user-attachments/assets/98f9b283-8566-4d77-b1ef-35576ca83dd6" />
 
