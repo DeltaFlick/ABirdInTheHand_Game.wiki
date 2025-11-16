@@ -45,4 +45,8 @@ Title Screen: Plays at the beginning of the game, includes start and exit button
 
 Options Menu: Allows the players to change certain options (not fully implemented yet)
 
-Game Over Screen: When either character type wins or loses, the corresponding game over screen appears, you can either exit to the title screen or return to the lobby.
+Game Over Screen: When players win, lose or draw, the corresponding game over screen appears, you can either exit to the title screen or return to the lobby.
+
+Character Selector: A simple character selection menu when pressing ESC or SELECT that lets players choose which character they want to swap to
+
+In Round Menu: A simple in round menu that can take players to an options panel or back to the title screen (not fully implemented & title screen button disabled for now)
