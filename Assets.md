@@ -214,6 +214,8 @@
 
 ### Textures
 
+* FenceTexture
+* RopeWallTexture
 * BirdUV
 * BudgieDrama
 * UVMapEnviro
