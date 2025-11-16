@@ -85,35 +85,77 @@
 
 ### Main House
 
+* AcousticGuitar
 * Arm Chair
+* BathroomSink
 * Bin
 * Bird Cage
 * Book Shelf
-* Box
-* Box_Broken
-* Building
-* Coffee Table
-* Console Table
+* CageTable
+* Car
+* Carpet
+* CoffeeTable
+* ConsoleTable
 * Couch
+* DeskChair
+* DeskChairv2
 * Desk
-* Desk Chair
-* Double Bed
-* Flat Screen
-* Floor Lamp
+* Deskv2
+* DoorsLayer
+* DoubleBed
+* DrumSeat
+* DrumsetMiddle
+* DrumsetSide
+* DrumsetThin
+* ElectricGuitar
+* EndTable
+* FlatScreen
+* FloorLamp
+* FloorPlane
 * Fridge
-* Garage Short Drawers
-* Garage Tall Drawers
-* Gas Can
-* Gas Can Shelf
-* Kitchen Cabinet
-* Pantry Shelf
-* Potted Tree
-* Side Table 
+* GarageShortDrawers
+* GarageTallDrawers
+* GasCanG
+* GasCanR
+* GasCanShelf
+* Hanger
+* HangerShelf
+* KitchenCabinet
+* Ladder
+* LaundryBasket
+* PantryShelf
+* Pants
+* PatioChair
+* PatioChairv2
+* PatioPlant
+* PianoKeyboard
+* PianoSeat
+* Planter
+* PottedTree
+* Pouf
+* Shirt
+* Shower
+* SideTable 
+* SingleBed
+* SpeakerFloor
+* SpeakerStanding
+* Staircase
 * Stool
-* Storage Cubes
+* StorageCubes
 * Stove
+* Toilet
+* TowelHolder
+* TowelLarge
+* TowelSmall
+* TpHolderEmpty
+* TpHolderFull
 * Tyre
-* Tyre Shelf
+* TyreShelf
+* TyreStack
+* Wardrobe
+* WashingLine
+* WashingMachine
+* WateringCan
 
 ## Animations
 
