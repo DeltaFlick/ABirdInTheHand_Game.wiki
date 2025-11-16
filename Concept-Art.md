@@ -16,27 +16,43 @@
 
 SL
 
-### Bird Concepts 
-
-![image](https://github.com/user-attachments/assets/70fd6b72-b600-46a1-afd2-7b7f5282721e)
-
-![image 2](https://github.com/user-attachments/assets/7b9d1a76-c1ad-448f-9a49-9068e18e429e)
-
-![image](https://github.com/user-attachments/assets/f818482a-a362-4ed9-a694-6d394472ae2b)
-
-SL
-
-![Collab_work_MalDump](https://github.com/user-attachments/assets/73b3c37e-37a1-4c4b-a96a-03c4fe60ee64)
-
-FC
-
 ### Budgie Turnarounds
 
 ![bird blue ref](https://github.com/user-attachments/assets/b6351861-2b0c-47b7-aeab-86b233aae4da)
 
 ![budgie green](https://github.com/user-attachments/assets/5d3836b1-3c97-450b-bfaf-66dd6cac6bf5)
-
 SL
+
+### Cockatiel Sketches
+
+<img width="2480" height="3508" alt="hTdRJE" src="https://github.com/user-attachments/assets/61aa87d6-db85-49b4-87d4-aa1d61f5c644" />
+SL
+
+### Cockatiel Turnaround
+
+<img width="3508" height="2480" alt="cockatiel turnaround colour" src="https://github.com/user-attachments/assets/c068aa00-ad4c-4ab0-b59b-938310daf583" />
+SL
+
+### Lovebird Sketches
+
+<img width="1844" height="2606" alt="lovebird sketches1" src="https://github.com/user-attachments/assets/2e81809c-3888-4b20-9f23-a55d6e175313" />
+SL
+
+### Lovebird Turnaround
+
+<img width="3508" height="2480" alt="lovebid turnaround updated" src="https://github.com/user-attachments/assets/9bd66818-2de8-454c-9a98-5886ad86be45" />
+SL
+
+### Pigeon Sketches
+
+<img width="1600" height="1200" alt="pigeons" src="https://github.com/user-attachments/assets/59b013ed-3663-4a32-9192-59a8b546e565" />
+SL
+
+### Pigeon Turnaround
+
+<img width="3508" height="2480" alt="pig turnaround updated" src="https://github.com/user-attachments/assets/ab2eccb5-2acd-4992-8e2b-fe759141722e" />
+SL
+
 
 ## Humans
 
