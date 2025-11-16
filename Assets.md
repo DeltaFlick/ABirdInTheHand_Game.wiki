@@ -157,6 +157,41 @@
 * WashingMachine
 * WateringCan
 
+### Breakables
+
+* Book
+* BookShattered
+* Bowl
+* BowlShattered
+* Can
+* CanShattered
+* Fork
+* ForkShattered
+* Glass
+* GlassShattered
+* GreetingCard
+* GreetingCardShattered
+* Jar
+* JarShattered
+* Knife
+* KnifeShattered
+* MartiniGlass
+* MartiniGlassShattered
+* Mug
+* MugSgattered
+* Pencil
+* PencilShattered
+* Plate
+* PlateShattered
+* SaltPepper
+* SaltPepperShattered
+* Spoon
+* SpoonShattered
+* Teaspoon
+* TeaspoonShattered
+* Trophy
+* TrophyShattered
+
 ## Animations
 
 * BudgieV1B@Fly
