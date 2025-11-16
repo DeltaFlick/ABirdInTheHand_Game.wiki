@@ -1,3 +1,4 @@
+# Semester 1
 ### What went well: ###
 
 * Role flexibility 
@@ -18,3 +19,25 @@
 * Make a mood board for colouring and lighting
 * More frequent team meetings
 * Put more time into planning the entire project at the beginning
+
+# Semester 2
+### What went well: ###
+
+* 
+* 
+* 
+* 
+
+### What didn't go well: ###
+
+* 
+* 
+* 
+* 
+
+### What could you have done differently: ###
+
+* 
+* 
+* 
+* 
