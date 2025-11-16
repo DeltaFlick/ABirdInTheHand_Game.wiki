@@ -1,6 +1,6 @@
 ## Art
 
-### Character Models
+## Character Models
 
 * BudgieV1B
 * BudgieV1G
@@ -10,9 +10,9 @@
 * Mitch
 * Minnie
 
-### Environment Models
+## Environment Models
 
-## Lobby
+### Lobby
 
 * ArcadeAirHockey
 * ArcadeAirHockeyPuck
@@ -83,8 +83,7 @@
 * SpaceRoundBuilding
 * SpaceSatelliteDish
 
-## Main House
-
+### Main House
 
 * Arm Chair
 * Bin
@@ -116,7 +115,7 @@
 * Tyre
 * Tyre Shelf
 
-### Animations (Not implemented yet)
+## Animations
 
 * BudgieV1B@Fly
 * BudgieV1B@Walk
@@ -125,7 +124,7 @@
 * BudgieV1G@Walk
 * BudgieV1G@Wiggle
 
-### 2D Art
+## 2D Art
 
 * Amoriate Font
 * Amoriate SDF
@@ -140,10 +139,6 @@
 * Birb
 
 ## Prefabs
-
-### Environment Prefabs
-
-* Box_Broken
 
 ### Player Prefabs
 
