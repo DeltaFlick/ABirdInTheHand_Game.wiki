@@ -14,6 +14,8 @@
 
 ![b52](https://github.com/user-attachments/assets/0664850b-08ed-44e8-8d1e-ac2d71ed067f)
 
+<img width="414" height="410" alt="image" src="https://github.com/user-attachments/assets/6fd31ea1-bb94-42d6-8ade-c7a44b12a524" />
+
 SL
 
 ### Budgie Turnarounds
@@ -25,22 +27,26 @@ SL
 
 ### Cockatiel Sketches
 
-<img width="2480" height="3508" alt="hTdRJE" src="https://github.com/user-attachments/assets/61aa87d6-db85-49b4-87d4-aa1d61f5c644" />
+<img width="1000" height="1415" alt="c2" src="https://github.com/user-attachments/assets/6153df92-8730-455f-ac46-2bf23ad50d10" />
+
 SL
 
 ### Cockatiel Turnaround
 
-<img width="3508" height="2480" alt="cockatiel turnaround colour" src="https://github.com/user-attachments/assets/c068aa00-ad4c-4ab0-b59b-938310daf583" />
+<img width="1200" height="848" alt="cockatiel turnaround colour3" src="https://github.com/user-attachments/assets/0ec88b2e-0ae4-4d92-8237-9b19084ecb8f" />
+
 SL
 
 ### Lovebird Sketches
 
-<img width="1844" height="2606" alt="lovebird sketches1" src="https://github.com/user-attachments/assets/2e81809c-3888-4b20-9f23-a55d6e175313" />
+<img width="1000" height="1413" alt="l2" src="https://github.com/user-attachments/assets/a9f6f4b2-8929-4950-8e18-50c4e1f6c267" />
+
+<img width="434" height="409" alt="image1" src="https://github.com/user-attachments/assets/13bd306e-677a-48e1-af99-bda82c9c6b11" />
 SL
 
 ### Lovebird Turnaround
 
-<img width="3508" height="2480" alt="lovebid turnaround updated" src="https://github.com/user-attachments/assets/9bd66818-2de8-454c-9a98-5886ad86be45" />
+<img width="1200" height="848" alt="lovebid turnaround updated3" src="https://github.com/user-attachments/assets/4a6ca3ef-0b40-4534-87e8-87f3065cf7b6" />
 SL
 
 ### Pigeon Sketches
@@ -50,7 +56,7 @@ SL
 
 ### Pigeon Turnaround
 
-<img width="3508" height="2480" alt="pig turnaround updated" src="https://github.com/user-attachments/assets/ab2eccb5-2acd-4992-8e2b-fe759141722e" />
+<img width="1200" height="848" alt="pig turnaround updated3" src="https://github.com/user-attachments/assets/368dd54f-211b-4d80-bbc8-25dfe2ccf3f7" />
 SL
 
 
